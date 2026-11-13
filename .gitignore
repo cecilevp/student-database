@@ -1,3 +1,4 @@
 main
-data.binsdb
+data.bin
+sdb
 *.o
